@@ -1,1 +1,1 @@
-Welcome to the gcloud-ruby wiki!
+Welcome to the google-cloud-ruby wiki!
