@@ -5,4 +5,4 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Support for JRuby|[#712](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/712)|backlog|
 |container|gcr.io listing tags|[#739](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/739)|backlog|
 |appengine|App Engine Admin API|[#732](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/732)|backlog|
-|storage|File IAM methods|#1383|backlog|
+|storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
