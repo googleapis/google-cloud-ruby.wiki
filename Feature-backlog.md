@@ -6,3 +6,5 @@ The following table is a digest of features and enhancements requested through t
 |container|gcr.io listing tags|[#739](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/739)|backlog|
 |appengine|App Engine Admin API|[#732](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/732)|backlog|
 |storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
+|auth|Application Default Credentials|[#951](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/951)|backlog|
+|bigtable|Add support for Bigtable|[#1118](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1118)|backlog|
