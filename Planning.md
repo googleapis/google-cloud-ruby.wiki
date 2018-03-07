@@ -1,0 +1,15 @@
+# Planning
+
+This page is the home for improvements to this project that do not belong in the [Feature backlog](Feature-backlog).
+
+## Documentation
+
+There is a strong consensus to move the gh-pages documentation to a community-standard format with a GCP theme. The most likely format is the default output of YARD.
+
+The new format needs to resolve the following cleanup issues, which were closed on 2018-3-6 (but not fixed) due to delays in moving to a new format:
+
+* [Links to source code of methods on protobuf types are broken](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1423)
+* [Full YARD parameter type is not displayed in documentation](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1422)
+* [Links to library methods not resolved in guides](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1370)
+* [gh-pages "umbrella" package nav not active when Protobuf type is viewed](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1258)
+* ['Data Types' nav item not active when GAPIC type is viewed](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1252)
