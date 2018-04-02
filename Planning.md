@@ -4,7 +4,7 @@ This page is the home for improvements to this project that do not belong in the
 
 ## Documentation
 
-There is a strong consensus to move the gh-pages documentation to a community-standard format with a GCP theme. The most likely format is the default output of YARD.
+There is a strong consensus to move the gh-pages documentation to a community-standard format with a GCP theme. The most likely format is the default output of YARD. See [google-cloud-ruby on rubydoc.info](http://www.rubydoc.info/github/GoogleCloudPlatform/google-cloud-ruby) for a non-customized, default example. This format can be customized with GCP branding, and we have branding assets (CSS, etc) that we used for the documentation prior to the Angular site app.
 
 The new format needs to resolve the following cleanup issues, which were closed on 2018-3-6 (but not fixed) due to delays in moving to a new format:
 
