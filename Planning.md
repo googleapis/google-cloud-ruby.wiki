@@ -17,7 +17,7 @@ The new format needs to resolve the following cleanup issues, which were closed 
 * Yield param types do not link
 * [Add Search](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/86)
 * [Add API Reference](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/85)
-* [Add inheritance to Code Constucts JSON](Add inheritance to Code Constucts JSON )
+* [Add inheritance to Code Constucts JSON](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/84)
 * [Add namespace navigation to Code Constucts JSON](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/83)
 * [Add type to Code Constructs JSON](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/81)
 * [Add Method Groups](https://github.com/GoogleCloudPlatform/google-cloud-common/issues/80)
