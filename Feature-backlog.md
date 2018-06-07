@@ -10,5 +10,7 @@ The following table is a digest of features and enhancements requested through t
 |logging|Exclusions|[#1814](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1814)|backlog|
 |logging|update_mask and span_id|[#1841](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1841)|backlog|
 |pubsub|Support for JRuby|[#712](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/712)|backlog|
+|pubsub|Topic labels and update|[#1815](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1815)|backlog|
+|pubsub|Snapshot labels and update|[#1816](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1816)|backlog|
 |resource manager|Filter Syntax|[#363](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/363)|backlog|
 |storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
