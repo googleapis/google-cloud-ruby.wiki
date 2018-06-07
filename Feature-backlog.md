@@ -2,9 +2,9 @@ The following table is a digest of features and enhancements requested through t
 
 |API|Feature request detail|Issue URL(s)|Status|
 |---|---|---|---|
-|pubsub|Support for JRuby|[#712](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/712)|backlog|
 |appengine|App Engine Admin API|[#732](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/732)|backlog|
-|storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
 |auth|Application Default Credentials|[#951](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/951)|backlog|
-|resource manager|Filter Syntax|[#363](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/363)|backlog|
 |logging|Objects for Logging Sink|[#562](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/562)|backlog|
+|pubsub|Support for JRuby|[#712](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/712)|backlog|
+|resource manager|Filter Syntax|[#363](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/363)|backlog|
+|storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
