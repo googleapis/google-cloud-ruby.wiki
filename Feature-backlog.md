@@ -4,6 +4,7 @@ The following table is a digest of features and enhancements requested through t
 |---|---|---|---|
 |appengine|App Engine Admin API|[#732](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/732)|backlog|
 |auth|Application Default Credentials|[#951](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/951)|backlog|
+|datastore|reserve_ids|[#1812](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1812)|backlog|
 |kms|Support Cloud KMS|[#1832](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1832)|backlog|
 |logging|Objects for Logging Sink|[#562](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/562)|backlog|
 |logging|Exclusions|[#1814](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1814)|backlog|
