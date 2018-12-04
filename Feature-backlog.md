@@ -13,3 +13,4 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Snapshot labels and update|[#1816](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1816)|backlog|
 |resource manager|Filter Syntax|[#363](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/363)|backlog|
 |storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
+| - |YARD Parsing Warnings & Errors|[#2265](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/2265)|backlog|
