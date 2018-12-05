@@ -14,3 +14,4 @@ The following table is a digest of features and enhancements requested through t
 |resource manager|Filter Syntax|[#363](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/363)|backlog|
 |storage|File IAM methods|[#1383](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/1383)|backlog|
 | - |YARD Parsing Warnings & Errors|[#2265](https://github.com/GoogleCloudPlatform/google-cloud-ruby/issues/2265)|backlog|
+| - |Document GAPIC generated Credentials classes|[#2234](https://github.com/googleapis/google-cloud-ruby/issues/2234)|backlog|
