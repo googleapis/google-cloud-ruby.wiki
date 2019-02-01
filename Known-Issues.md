@@ -1,11 +1,11 @@
 # Kokoro Build Failures
 ## Deterministic Failures
 ### Linux
-* [Post](https://source.cloud.google.com/results/invocations/1f91bd8c-4545-4bb4-b57b-920d3b833135/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Flinux%2Fpost/log) - Unable to generate docs for the talent library.
+* [post](https://source.cloud.google.com/results/invocations/1f91bd8c-4545-4bb4-b57b-920d3b833135/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Flinux%2Fpost/log) - Unable to generate docs for the talent library.
 ### OSx
-* [Bigtable](https://source.cloud.google.com/results/invocations/3e008a31-8d0e-4387-b374-7d4cf76383cc/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fbigtable/log)
-* [Spanner](https://source.cloud.google.com/results/invocations/32caf52c-7784-471d-a5c6-bf92ea31c1b5/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fspanner/log)
-* [Speech](https://source.cloud.google.com/results/invocations/b666c402-23e6-4734-af2d-75559a6fa5f3/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fspeech/log)
+* [bigtable](https://source.cloud.google.com/results/invocations/3e008a31-8d0e-4387-b374-7d4cf76383cc/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fbigtable/log)
+* [spanner](https://source.cloud.google.com/results/invocations/32caf52c-7784-471d-a5c6-bf92ea31c1b5/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fspanner/log)
+* [speech](https://source.cloud.google.com/results/invocations/b666c402-23e6-4734-af2d-75559a6fa5f3/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fosx%2Fspeech/log)
 ### Windows
 * [asset](https://source.cloud.google.com/results/invocations/8b965e68-6f56-4454-a14c-eee953e14213/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fwindows%2Fasset/log)
 * [bigquery-data_transfer](https://source.cloud.google.com/results/invocations/f1fa83b7-678e-4935-aadd-b20b8798d243/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fcontinuous%2Fwindows%2Fbigquery-data_transfer/log)
@@ -39,4 +39,4 @@
 
 ## Intermittent Failures
 ### Linux
-* [Any](https://source.cloud.google.com/results/invocations/7b7c11c8-6471-4224-9f53-27690ecb2565/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fpresubmit%2Flinux%2Fstackdriver/log) - Failed to pull docker image. If this issue comes up within a PR, add the label "kokoro:force-run" to try again.
+* [any](https://source.cloud.google.com/results/invocations/7b7c11c8-6471-4224-9f53-27690ecb2565/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fpresubmit%2Flinux%2Fstackdriver/log) - Failed to pull docker image. If this issue comes up within a PR, add the label "kokoro:force-run" to try again.
