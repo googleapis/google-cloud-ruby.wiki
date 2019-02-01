@@ -39,4 +39,4 @@
 
 ## Intermittent Failures
 ### Linux
-* [Any](https://source.cloud.google.com/results/invocations/7b7c11c8-6471-4224-9f53-27690ecb2565/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fpresubmit%2Flinux%2Fstackdriver/log) - Failed to pull docker image. If this issue comes up within a PR, add the label kokoro:force-run to try again.
+* [Any](https://source.cloud.google.com/results/invocations/7b7c11c8-6471-4224-9f53-27690ecb2565/targets/cloud-devrel%2Fclient-libraries%2Fgoogle-cloud-ruby%2Fpresubmit%2Flinux%2Fstackdriver/log) - Failed to pull docker image. If this issue comes up within a PR, add the label "kokoro:force-run" to try again.
